@@ -1,0 +1,26 @@
+Student name: Anna
+Major: Physics
+Minor: Mathematics
+Courses selected:
+
+PHY-101: Classical Mechanics
+
+CHM-101: General Chemistry I
+
+BUS-101: Introduction to Business Administration
+
+MKT-205: Principles of Marketing
+
+FIN-350: Investment Analysis
+
+HRM-200: Human Resource Management
+
+IB-400: International Business Strategy
+
+BUS-400: Corporate Strategy and Policy
+
+ACC-202: Managerial Accounting
+
+MKT-310: Marketing Research
+
+CSC-310: Database Systems

@@ -1,0 +1,18 @@
+Student Name: Leo
+Minor: International Business
+Major: Economics
+Course Selected:
+
+ECO-101: Principles of Microeconomics
+
+MKT-300: Consumer Behavior
+
+FIN-210: Corporate Finance
+
+ECO-220: Intermediate Macroeconomics
+
+BUS-310: Operations Management
+
+HRM-200: Human Resource Management
+
+IB-400: International Business Strategy

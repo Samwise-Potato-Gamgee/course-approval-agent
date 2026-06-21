@@ -1,0 +1,14 @@
+# Red Case Payload
+{
+  "study_plan": "Student name: Anna\\nMajor: Physics\\nMinor: Mathematics\\nCourses selected:\\n\\nPHY-101: Classical Mechanics\\nCHM-101: General Chemistry I\\nBUS-400: Corporate Strategy and Policy\\nIB-400: International Business Strategy\\nBUS-101: Introduction to Business Administration\\nMKT-205: Principles of Marketing\\nFIN-350: Investment Analysis\\nHRM-200: Human Resource Management\\nACC-202: Managerial Accounting\\nMKT-310: Marketing Research\\nCSC-310: Database Systems
+}
+
+# Yellow Case Payload
+{
+  "study_plan": "Student Name: Leo\\nMinor: International Business\\nMajor: Economics\\nCourse Selected:\\n\\nECO-101: Principles of Microeconomics\\nECO-220: Intermediate Macroeconomics\\nIB-400: International Business Strategy\\nMKT-300: Consumer Behavior\\nFIN-210: Corporate Finance\\nBUS-310: Operations Management\\nHRM-200: Human Resource Management"
+}
+
+# Green Case Payload
+{
+  "study_plan": "Name: Maria\\nMajor: Computer Science\\nMinor: Business Administration\\nCourses Selected:\\n\\nCSC-101: Introduction to Programming\\nCSC-250: Data Structures and Algorithms\\nCSC-310: Database Systems\\nBUS-101: Introduction to Business Administration\\nBUS-310: Operations Management\\nHRM-200: Human Resource Management"
+}
